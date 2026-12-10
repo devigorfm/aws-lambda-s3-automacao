@@ -1,0 +1,9 @@
+data,produto,categoria,valor
+2026-12-01,Notebook,Eletronicos,3500.00
+2026-12-01,Mouse,Eletronicos,89.90
+2026-12-02,Cadeira,Moveis,749.50
+2026-12-03,Mesa,Moveis,1200.00
+2026-12-03,Caneta,Papelaria,4.50
+2026-12-04,Caderno,Papelaria,22.90
+2026-12-05,Monitor,Eletronicos,1150.00
+2026-12-05,Brinde,Papelaria,nao-informado
